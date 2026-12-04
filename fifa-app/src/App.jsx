@@ -14,7 +14,7 @@ function App() {
             jerseyNumber: 10,
             age: 19,
             position: 'Winger',
-            image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=500',
+            image: 'https://i.pinimg.com/736x/64/80/fc/6480fc6d97ca1e4752b3718283bbb93f.jpg',
         },
         {
             id: 2,
@@ -24,7 +24,7 @@ function App() {
             jerseyNumber: 8,
             age: 24,
             position: 'Midfielder',
-            image: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=500',
+            image: 'https://i.pinimg.com/736x/e2/98/70/e29870eefe68c72e048131ec15e094d8.jpg',
         },
         {
             id: 3,
@@ -34,7 +34,7 @@ function App() {
             jerseyNumber: 10,
             age: 27,
             position: 'Forward',
-            image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500',
+            image: 'https://i.pinimg.com/736x/8c/78/fd/8c78fdeda42f75009ebdc924c559ff1a.jpg',
         },
         {
             id: 4,
@@ -44,7 +44,7 @@ function App() {
             jerseyNumber: 5,
             age: 23,
             position: 'Midfielder',
-            image: 'https://images.unsplash.com/photo-1504593811423-6dd665756598?w=500',
+            image: 'https://i.pinimg.com/736x/39/cc/74/39cc74fed07dac3c59df2f419621199f.jpg',
         },
         {
             id: 5,
@@ -54,7 +54,7 @@ function App() {
             jerseyNumber: 9,
             age: 26,
             position: 'Striker',
-            image: 'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=500',
+            image: 'https://i.pinimg.com/736x/de/cb/a2/decba24cc9bb55e6db2e51451d6fbb4e.jpg',
         },
         {
             id: 6,
@@ -64,7 +64,7 @@ function App() {
             jerseyNumber: 11,
             age: 34,
             position: 'Winger',
-            image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=500',
+            image: 'https://i.pinimg.com/736x/c4/32/f5/c432f5258186cf955ac5b0cf8af1284b.jpg',
         },
         {
             id: 7,
@@ -74,7 +74,7 @@ function App() {
             jerseyNumber: 10,
             age: 29,
             position: 'Forward',
-            image: 'https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?w=500',
+            image: 'https://i.pinimg.com/736x/d6/ea/d6/d6ead695a3097b698df2eb38cf4640e7.jpg',
         },
         {
             id: 8,
@@ -84,7 +84,7 @@ function App() {
             jerseyNumber: 9,
             age: 33,
             position: 'Striker',
-            image: 'https://images.unsplash.com/photo-1463453091185-61582044d556?w=500',
+            image: 'https://i.pinimg.com/736x/ba/ba/4f/baba4f1347e08e1c35f15f0ac989c4e9.jpg',
         },
     ];
 
