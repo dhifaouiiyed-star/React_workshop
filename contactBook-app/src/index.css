@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Public Sans", system-ui, sans-serif;
+  --color-teal-ink: #0f5257;
+}
+
+body {
+  @apply bg-white font-sans text-neutral-900 antialiased;
+}

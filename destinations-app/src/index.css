@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Source Sans 3", system-ui, sans-serif;
+  --font-serif: "Libre Caslon Text", Georgia, serif;
+  --color-ivory: #fbfaf7;
+  --color-navy: #1b2a41;
+  --color-rust: #a4471f;
+}
+
+body {
+  @apply bg-ivory font-sans text-navy antialiased;
+}

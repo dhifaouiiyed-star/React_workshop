@@ -1,0 +1,377 @@
+/* ---------- Layout ---------- */
+.ms-app {
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+}
+
+.ms-app main {
+  flex: 1;
+}
+
+/* ---------- Navbar ---------- */
+.ms-navbar {
+  background-color: var(--ms-navy);
+  padding-block: 0.65rem;
+  box-shadow: 0 2px 14px rgba(15, 32, 62, 0.18);
+}
+
+.ms-brand {
+  display: flex;
+  align-items: center;
+  color: #fff;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  font-size: 1.05rem;
+}
+
+.ms-brand:hover,
+.ms-brand:focus {
+  color: #fff;
+}
+
+.ms-nav-links .nav-link {
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 0.92rem;
+  font-weight: 500;
+  padding-inline: 0.95rem;
+  position: relative;
+  transition: color 0.2s ease;
+}
+
+.ms-nav-links .nav-link:hover,
+.ms-nav-links .nav-link:focus,
+.ms-nav-links .nav-link.active {
+  color: #fff;
+}
+
+.ms-nav-links .nav-link.active::after {
+  content: '';
+  position: absolute;
+  left: 0.95rem;
+  right: 0.95rem;
+  bottom: 0.15rem;
+  height: 2px;
+  border-radius: 2px;
+  background-color: var(--ms-blue);
+}
+
+.ms-icon-btn {
+  color: #fff;
+  padding: 0.35rem 0.5rem;
+  line-height: 1;
+  text-decoration: none;
+}
+
+.ms-icon-btn:hover,
+.ms-icon-btn:focus {
+  color: #cfe0ff;
+}
+
+.ms-cart-badge {
+  position: absolute;
+  top: -2px;
+  right: -4px;
+  font-size: 0.65rem;
+  padding: 0.25em 0.45em;
+}
+
+.ms-search {
+  width: 100%;
+  padding-block: 0.6rem 0.25rem;
+}
+
+.ms-search .form-control {
+  border: 0;
+  border-radius: 8px;
+}
+
+.ms-navbar .navbar-toggler {
+  border: 0;
+  padding: 0.25rem 0.4rem;
+}
+
+.ms-navbar .navbar-toggler:focus {
+  box-shadow: none;
+}
+
+/* ---------- Carousel ---------- */
+.ms-carousel .carousel-item {
+  background-color: var(--ms-navy-dark);
+}
+
+.ms-slide {
+  position: relative;
+  height: 460px;
+}
+
+.ms-slide-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 35%;
+}
+
+.ms-slide-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(10, 22, 44, 0.82) 0%,
+    rgba(10, 22, 44, 0.55) 45%,
+    rgba(10, 22, 44, 0.15) 100%
+  );
+}
+
+.ms-slide-content {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+}
+
+.ms-slide-text {
+  max-width: 540px;
+  color: #fff;
+}
+
+.ms-slide-text h1 {
+  font-size: clamp(1.9rem, 4.5vw, 3.2rem);
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  line-height: 1.1;
+  margin-bottom: 0.75rem;
+}
+
+.ms-slide-text p {
+  font-size: 1.05rem;
+  color: rgba(255, 255, 255, 0.88);
+  margin-bottom: 1.6rem;
+}
+
+.ms-shop-btn {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  padding: 0.6rem 1.6rem;
+  font-weight: 600;
+  font-size: 0.98rem;
+}
+
+.ms-carousel .carousel-indicators {
+  margin-bottom: 1.4rem;
+}
+
+.ms-carousel .carousel-indicators [data-bs-target] {
+  width: 26px;
+  height: 6px;
+  border-radius: 999px;
+  border: 0;
+  opacity: 0.45;
+}
+
+.ms-carousel .carousel-indicators .active {
+  opacity: 1;
+  background-color: #fff;
+}
+
+.ms-carousel .carousel-control-prev,
+.ms-carousel .carousel-control-next {
+  width: 7%;
+  opacity: 0.85;
+}
+
+.ms-carousel .carousel-control-prev-icon,
+.ms-carousel .carousel-control-next-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.18);
+  background-size: 45% 45%;
+  backdrop-filter: blur(2px);
+}
+
+/* ---------- Products ---------- */
+.ms-products {
+  padding: 4rem 0 4.5rem;
+}
+
+.ms-section-head {
+  margin-bottom: 2rem;
+}
+
+.ms-section-head h2 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--ms-navy);
+  margin-bottom: 0.25rem;
+}
+
+.ms-section-head p {
+  color: var(--ms-muted);
+  margin-bottom: 0;
+}
+
+.ms-product-card {
+  border: 1px solid #e9edf3;
+  border-radius: 14px;
+  overflow: hidden;
+  background-color: #fff;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.ms-product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 30px rgba(19, 41, 79, 0.12);
+}
+
+.ms-product-media {
+  height: 200px;
+  background-color: #eef1f6;
+  overflow: hidden;
+}
+
+.ms-product-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.ms-product-card:hover .ms-product-media img {
+  transform: scale(1.06);
+}
+
+.ms-product-category {
+  font-size: 0.7rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--ms-muted);
+  margin-bottom: 0.35rem;
+}
+
+.ms-product-title {
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: var(--ms-navy);
+  margin-bottom: 0.35rem;
+}
+
+.ms-product-price {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--ms-blue);
+  margin-bottom: 1rem;
+}
+
+.ms-add-btn {
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding-block: 0.5rem;
+}
+
+/* ---------- Footer ---------- */
+.ms-footer {
+  background-color: var(--ms-navy);
+  color: rgba(255, 255, 255, 0.8);
+  padding: 3rem 0 1.5rem;
+}
+
+.ms-footer-brand {
+  display: flex;
+  align-items: center;
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 0.4rem;
+}
+
+.ms-footer-tagline {
+  font-size: 0.9rem;
+  margin-bottom: 0;
+}
+
+.ms-footer-title {
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-bottom: 0.85rem;
+}
+
+.ms-footer-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.ms-footer-list li {
+  margin-bottom: 0.4rem;
+}
+
+.ms-footer-list a,
+.ms-socials a {
+  color: rgba(255, 255, 255, 0.78);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.ms-footer-list a:hover,
+.ms-socials a:hover {
+  color: #fff;
+}
+
+.ms-socials {
+  display: flex;
+  gap: 0.6rem;
+}
+
+.ms-socials a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.12);
+}
+
+.ms-socials a:hover {
+  background-color: var(--ms-blue);
+}
+
+.ms-footer-rule {
+  border-color: rgba(255, 255, 255, 0.15);
+  margin: 2rem 0 1rem;
+}
+
+.ms-copyright {
+  text-align: center;
+  font-size: 0.85rem;
+  margin-bottom: 0;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 991.98px) {
+  .ms-nav-links {
+    padding-block: 0.5rem;
+  }
+
+  .ms-nav-links .nav-link.active::after {
+    display: none;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .ms-slide {
+    height: 340px;
+  }
+
+  .ms-products {
+    padding: 2.5rem 0 3rem;
+  }
+
+}

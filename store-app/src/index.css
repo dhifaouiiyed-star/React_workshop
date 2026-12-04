@@ -1,0 +1,24 @@
+:root {
+  --ms-navy: #13294f;
+  --ms-navy-dark: #0e1f3d;
+  --ms-blue: #0d6efd;
+  --ms-body: #f7f8fa;
+  --ms-text: #1f2937;
+  --ms-muted: #6b7280;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--ms-body);
+  color: var(--ms-text);
+  font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  max-width: 100%;
+}
